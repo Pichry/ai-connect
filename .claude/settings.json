@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:/Users/HP/Documents/Project/Multi-page website for IBG CBC/backend/src/modules/contact\" \"c:/Users/HP/Documents/Project/Multi-page website for IBG CBC/backend/src/modules/events\" \"c:/Users/HP/Documents/Project/Multi-page website for IBG CBC/backend/src/modules/members\" \"c:/Users/HP/Documents/Project/Multi-page website for IBG CBC/backend/src/prisma\" \"c:/Users/HP/Documents/Project/Multi-page website for IBG CBC/backend/prisma\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\HP\\Documents\\Project\\Multi-page website for IBG CBC\\backend\\src\\modules"
+    ]
+  }
+}
